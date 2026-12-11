@@ -1,0 +1,18 @@
+# Expense Tracker & Receipt Scan
+
+> Free offline expense tracker and receipt scanner for Android by Oakbyte. No ads, no subscription, no account, no bank login. The app has no internet permission.
+
+Free: unlimited receipt scans, auto-capture (optional, best effort), wallets in any currency, budgets, bill reminders, reports, app lock, automatic backup, CSV export and import, 2 savings goals.
+Pro Gold (one-time purchase): expense report PDFs with receipt photos, accountant pack, work claim and year-in-review PDFs, repeat-charge finder, six-month bill forecast, net worth trend, sent-abroad totals, receipt gallery, more savings goals.
+Platform: Android only. App interface language: English.
+
+- Google Play: https://play.google.com/store/apps/details?id=com.aistudio.snaptax.x9kp
+- Home: https://rizwanfarooq780.github.io/
+- Offline expense tracker: https://rizwanfarooq780.github.io/offline-expense-tracker.html
+- Expense report with receipts: https://rizwanfarooq780.github.io/receipt-scanner-expense-report-pdf.html
+- For freelancers: https://rizwanfarooq780.github.io/expense-tracker-for-freelancers.html
+- Budget planner: https://rizwanfarooq780.github.io/budget-planner-app.html
+- Bill reminders: https://rizwanfarooq780.github.io/bill-reminder-app.html
+- Work claims: https://rizwanfarooq780.github.io/work-expense-claim-app.html
+- Money sent home: https://rizwanfarooq780.github.io/send-money-home-tracker.html
+- Privacy policy: https://rizwanfarooq780.github.io/offline-expense-tracker-privacy/
