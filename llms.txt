@@ -1,5 +1,7 @@
 # Expense Tracker & Receipt Scan
 
+Also known as: Offline Budget & Expense Tracker (the name shown on the phone after install).
+
 > Free offline expense tracker and receipt scanner for Android by Oakbyte. No ads, no subscription, no account, no bank login. The app has no internet permission.
 
 Free: unlimited receipt scans, auto-capture (optional, best effort), wallets in any currency, budgets, bill reminders, reports, app lock, automatic backup, CSV export and import, 2 savings goals.
