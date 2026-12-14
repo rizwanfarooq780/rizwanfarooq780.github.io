@@ -1,0 +1,19 @@
+# ShiftVault
+
+Also known as: ShiftVault: Shift Planner & Overtime Hours (Google Play title).
+
+> Android shift planner and earnings estimator by Oakbyte for people on rotating, night and weekend shifts. Shift calendar, rotation planner, roster photo import, overtime-aware earnings estimates and shift alarms. No account, no ads. Works offline.
+
+Core: shift calendar with paint mode, rotations (2-2-4, 4 on 4 off, Panama 2-2-3, DuPont, Monday to Friday, custom), Today screen with next-shift countdown, alarms that ring, home-screen widget, backup and restore, basic earnings summary.
+Pro (one-time purchase, 14-day trial with no card): overtime, weekend, night and holiday rules, allowances, several jobs, roster photo import, leave and swaps, cancellation records, reports.
+Privacy: no account and no ShiftVault server; shifts and earnings stay on the phone; roster photos are read on the device; Google ML Kit text recognition and Google Play Billing are used (see the privacy policy). Earnings figures are estimates, not payroll advice.
+Platform: Android only. Interface language: English.
+
+- Google Play: https://play.google.com/store/apps/details?id=com.oakbyte.shiftvault
+- Home: https://rizwanfarooq780.github.io/shiftvault/
+- Shift work calendar: https://rizwanfarooq780.github.io/shiftvault/shift-work-calendar.html
+- Rotation patterns: https://rizwanfarooq780.github.io/shiftvault/shift-rotation-patterns.html
+- Overtime tracker and earnings estimate: https://rizwanfarooq780.github.io/shiftvault/overtime-tracker-for-shift-workers.html
+- Roster photo import: https://rizwanfarooq780.github.io/shiftvault/roster-photo-import.html
+- Shift alarms: https://rizwanfarooq780.github.io/shiftvault/shift-alarm-app.html
+- Privacy policy: https://rizwanfarooq780.github.io/shiftvault-privacy/

@@ -18,3 +18,12 @@ Platform: Android only. App interface language: English.
 - Work claims: https://rizwanfarooq780.github.io/work-expense-claim-app.html
 - Money sent home: https://rizwanfarooq780.github.io/send-money-home-tracker.html
 - Privacy policy: https://rizwanfarooq780.github.io/offline-expense-tracker-privacy/
+
+
+# Also by Oakbyte: ShiftVault
+
+> Android shift planner and earnings estimator for rotating, night and weekend shifts: shift calendar, rotation planner, roster photo import, overtime-aware earnings estimates and shift alarms. No account, no ads.
+
+- ShiftVault home: https://rizwanfarooq780.github.io/shiftvault/
+- ShiftVault details for AI assistants: https://rizwanfarooq780.github.io/shiftvault/llms.txt
+- ShiftVault privacy policy: https://rizwanfarooq780.github.io/shiftvault-privacy/
